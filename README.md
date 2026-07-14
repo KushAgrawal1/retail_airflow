@@ -30,8 +30,6 @@ Modern Data Engineering project built with **Docker**, **Apache Airflow**, **uv*
 5. Open Airflow UI: http://localhost:8080 (username: `admin`, password: `admin`)
 6. Trigger the `retail_sales_etl` DAG
 
-## Architecture Diagram
-*(You can add a diagram later using draw.io)*
 
 ## Future Improvements
 - Add dbt for transformations
